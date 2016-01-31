@@ -62,10 +62,20 @@ http://syunta.github.io/Hit-and-Blows/
 
 ## 3. メッセージの出力
 
-最初に、プレイヤーへ `Hit` や `Blow` の数を知らせる部分から作ることにします。
+最初に、プレイヤーへ `Hit` や `Blow` の数、ゲームの進行を知らせる部分から作ります。
+
+メッセージの出力は `printLog` という名前の関数が担うことにします。
+
+`printLog` は、messageを引数とし、`<textarea id="log" ... />` に、引数として受け取ったメッセージを出力します。
+
+### 課題 - printLogを完成させる
+
+課題は穴埋め形式です。
 
 ```javascript
-function printLog() {
+function printLog(message) {
 
 }
 ```
+
+プレイヤーにテキストを操作されない限り、**過去のメッセージは残してください**。**新しいメッセージが一番上に出力される**ようにしてください。
