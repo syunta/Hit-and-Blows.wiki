@@ -110,3 +110,23 @@ function countHits(experiment, answer) {
   return hits;
 }
 ```
+
+* 1桁だけの比較ができるようにしてください。
+
+```javascript
+countHits("1", "1")
+// => 1
+countHits("2", "1")
+// => 0
+```
+
+* 2桁の比較ができるようにしてください。
+
+```javascript
+countHits("12", "12")
+// => 2
+countHits("23", "13")
+// => 1
+```
+
+* 4桁の比較ができるようにしてください。
