@@ -101,7 +101,7 @@ countHits("1234", "9274")
 // => 2
 ```
 
-## 課題 - countHitsを完成させる
+### 課題 - countHitsを完成させる
 
 ```javascript
 function countHits(experiment, answer) {
@@ -149,7 +149,7 @@ countBlows("1234", "3149")
 ### 課題 - countBlowsを完成させる
 
 ```javascript
-function countHits(experiment, answer) {
+function countBlows(experiment, answer) {
   // 頑張って Blow を数える
   return blows;
 }
