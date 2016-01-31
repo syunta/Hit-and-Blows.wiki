@@ -113,21 +113,21 @@ function countHits(experiment, answer) {
 
 * 1桁だけの比較ができるようにしてください。
 
-```javascript
-countHits("1", "1")
-// => 1
-countHits("2", "1")
-// => 0
-```
+  ```javascript
+  countHits("1", "1")
+  // => 1
+  countHits("2", "1")
+  // => 0
+  ```
 
 * 2桁の比較ができるようにしてください。
 
-```javascript
-countHits("12", "12")
-// => 2
-countHits("23", "13")
-// => 1
-```
+  ```javascript
+  countHits("12", "12")
+  // => 2
+  countHits("23", "13")
+  // => 1
+  ```
 
 * 4桁の比較ができるようにしてください。
 
@@ -146,11 +146,20 @@ countBlows("1234", "3149")
 // => 3
 ```
 
-* hoge
+### 課題 - countBlowsを完成させる
+
+```javascript
+function countHits(experiment, answer) {
+  // 頑張って Blow を数える
+  return blows;
+}
+```
+
+* 正解に同じ数字が含まれている場合、 `Blow` として数える単純な countBlows を作ってください。この時点では、`Hit` と `Blow` の区別は行いません。
 
   ```javascript
-  countBlows("1234", "3149")
-  // => 3
+  countBlows("1234", "1309")
+  // => 2
   ```
 
-* countBlowsの内部で、countHitsを使って、正しく振舞うcountBlowsを作ってください。
+* countBlows の内部で countHits を使い正しく振舞う countBlows を作ってください。
