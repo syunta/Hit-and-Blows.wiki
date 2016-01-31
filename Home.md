@@ -212,6 +212,54 @@ generateAnswer();
 // => "3491"
 ```
 
+### 課題 - generateAnswerを完成させる
+
+```javascript
+function generateAnswer() {
+  // 頑張って正解となる数を作る
+  return answer;
+}
+```
+
+* rondomInRangeを使い、好きなように作ってください。色々な方法が考えられます。
+
 ## 8. ゲームを完成させる
 
-これで必要な部品は全て完成しました。これまで作ってきた部品を使って、ゲームを完成させます。
+必要な部品は全て完成しました。これまで作ってきた部品を使い、ゲームを完成させます。
+
+### 課題 - startNewGameを完成させる
+
+startNewGameでは、正解となる数を生成し、どこかに記憶させる必要があります。
+
+```javascript
+function startNewGame() {
+  // generateAnswerを使い正解を作る
+  // 正解をどこかに記憶させる
+}
+```
+
+### 課題 - challengeを完成させる
+
+challengeはプレイヤーの入力と正解を比較します。
+
+正解だった場合、正解を知らせるメッセージを出力し、新しいゲームを開始します。
+
+不正解だった場合、`Hit` と `Blow` の数を数え、メッセージとして出力します。
+
+```javascript
+function challenge() {
+  // 入力と正解を比較する
+  //   正解の場合、printLogで知らせ、startNewGameする
+  //   失敗の場合、countHits, countBlows で Hit/Blow を数え、printLog で知らせる。
+}
+```
+
+### 課題 - giveUpを完成させる
+
+giveUpは、正解をメッセージで知らせ、新しいゲームを始めます。
+
+```javascript
+function giveUp() {
+  // 正解を printLogで知らせ、startNewGameする。
+}
+```
