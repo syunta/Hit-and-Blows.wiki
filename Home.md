@@ -201,7 +201,16 @@ rondomInRange(0, 3);
 
 ## 7. 正解となる数を生成する
 
+generateAnswer という名前の関数が担うことにします。
 
+正解のデータは文字列であることに注意してください。
+
+generateAnswerは、次のように振る舞います。
+
+```javascript
+generateAnswer();
+// => "3491"
+```
 
 ## 8. ゲームを完成させる
 
