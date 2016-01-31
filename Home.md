@@ -64,9 +64,9 @@ http://syunta.github.io/Hit-and-Blows/
 
 最初に、プレイヤーへ `Hit` や `Blow` の数、ゲームの進行を知らせる部分から作ります。
 
-メッセージの出力は `printLog` という名前の関数が担うことにします。
+メッセージの出力は printLog という名前の関数が担うことにします。
 
-`printLog` は、messageを引数とし、`<textarea id="log" ... />` に、引数として受け取ったメッセージを出力します。
+printLog は、messageを引数とし、`<textarea id="log" ... />` に、引数として受け取ったメッセージを出力します。
 
 ### 課題 - printLogを完成させる
 
@@ -85,3 +85,28 @@ function printLog(message) {
 * プレイヤーにテキストを操作されない限り、過去のメッセージを残すようにしてください。
 
 * 新しいメッセージが一番上に出力されるようにしてください。
+
+## 4. `Hit` の数を数える
+
+countHits という名前の関数が担うことにします。
+
+countHits は、ユーザーの予想(experiment)と、正解(answer)を引数に取り、Hit の数を返します。
+
+ユーザーの予想や正解のデータは、**文字列** で構成されることにします。
+
+つまり、countHitsは次のように振る舞います。
+
+```javascript
+countHits("1234", "9274")
+// => 2
+```
+
+## 課題 - countHitsを完成させる
+
+```javascript
+function countHits(experiment, answer) {
+  var hits = 0;
+  // 頑張って Hit を数える
+  return hits;
+}
+```
