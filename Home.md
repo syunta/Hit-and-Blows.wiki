@@ -159,7 +159,7 @@ function countHits(experiment, answer) {
 
   ```javascript
   countBlows("1234", "1309")
-  // => 2
+  // => 2 (Hit と Blow の区別をしていない)
   ```
 
-* countBlows の内部で countHits を使い正しく振舞う countBlows を作ってください。
+* countBlows の内部で countHits を使い、正しく振舞う countBlows を作ってください。
