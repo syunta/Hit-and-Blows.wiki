@@ -86,7 +86,7 @@ function printLog(message) {
 
 * 新しいメッセージが一番上に出力されるようにしてください。
 
-## 4. `Hit` の数を数える
+## 4. `Hit` を数える
 
 countHits という名前の関数が担うことにします。
 
@@ -130,3 +130,27 @@ countHits("23", "13")
 ```
 
 * 4桁の比較ができるようにしてください。
+
+## 5. `Blow` を数える
+
+countBlows という名前の関数が担うことにします。
+
+countBlows は、ユーザーの予想(experiment)と、正解(answer)を引数に取り、`Blow` の数を返します。
+
+countHitsと同様にユーザーの予想や正解のデータは、**文字列** で構成されます。
+
+つまり、countBlowsは次のように振る舞います。
+
+```javascript
+countBlows("1234", "3149")
+// => 3
+```
+
+* hoge
+
+  ```javascript
+  countBlows("1234", "3149")
+  // => 3
+  ```
+
+* countBlowsの内部で、countHitsを使って、正しく振舞うcountBlowsを作ってください。
