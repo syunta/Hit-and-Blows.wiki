@@ -113,21 +113,21 @@ function countHits(experiment, answer) {
 
 * 1桁だけの比較ができるようにしてください。
 
-  ```javascript
-  countHits("1", "1");
-  // => 1
-  countHits("2", "1");
-  // => 0
-  ```
+```javascript
+countHits("1", "1");
+// => 1
+countHits("2", "1");
+// => 0
+```
 
 * 2桁の比較ができるようにしてください。
 
-  ```javascript
-  countHits("12", "12");
-  // => 2
-  countHits("23", "13");
-  // => 1
-  ```
+```javascript
+countHits("12", "12");
+// => 2
+countHits("23", "13");
+// => 1
+```
 
 * 4桁の比較ができるようにしてください。
 
@@ -157,10 +157,10 @@ function countBlows(experiment, answer) {
 
 * 正解に同じ数字が含まれている場合、 `Blow` として数える単純な countBlows を作ってください。この時点では、`Hit` と `Blow` の区別は行いません。
 
-  ```javascript
-  countBlows("1234", "1309");
-  // => 2 (Hit と Blow の区別をしていない)
-  ```
+```javascript
+countBlows("1234", "1309");
+// => 2 (Hit と Blow の区別をしていない)
+```
 
 * countBlows の内部で countHits を使い、正しく振舞う countBlows を作ってください。
 
@@ -183,23 +183,25 @@ function rondomInRange(min, max) {
 }
 ```
 
-* 0以上1未満の乱数を返せるようにする。ヒント: Math.Rondom()を使うと楽です。
+* 0以上1未満の乱数を返せるようにしてください。ヒント: Math.Rondom()を使うと楽です。
 
-  ```javascript
-  rondomInRange();
-  // => 0.5735230222344398
-  ```
+```javascript
+rondomInRange();
+// => 0.5735230222344398
+```
 
-* 範囲内の乱数を返せるようにする。
+* 範囲内の乱数を返せるようにしてください。
 
-  ```javascript
-  rondomInRange(0, 3);
-  // => 2.0818157501053065
-  ```
+```javascript
+rondomInRange(0, 3);
+// => 2.0818157501053065
+```
 
-* 範囲内の整数を返せるようにし、rondomInRangeが正しく振舞うようにする。
+* 範囲内の整数を返せるようにし、rondomInRangeが正しく振舞うようにしてください。
 
 ## 7. 正解となる数を生成する
+
+
 
 ## 8. ゲームを完成させる
 
