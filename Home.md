@@ -166,27 +166,27 @@ countBlows("1234", "1309");
 
 ## 6. 乱数を作る
 
-正解となる数を生成する準備として、与えられた範囲内の整数を返す rodomInRange という名前の関数を作ります。
+正解となる数を生成する準備として、与えられた範囲内の整数を返す randomInRange という名前の関数を作ります。
 
-rondomInRange は次のように振る舞います。
+randomInRange は次のように振る舞います。
 
 ```javascript
-rondomInRange(0, 3);
+randomInRange(0, 3);
 // => 0,1,2,3 のいずれかを返す
 ```
 
-### 課題 - rondomInRangeを完成させる
+### 課題 - randomInRangeを完成させる
 
 ```javascript
-function rondomInRange(min, max) {
-  return; // min~max におさまる範囲のランダムな整数を返す
+function randomInRange(min, max) {
+  return randomInteger; // min~max におさまる範囲のランダムな整数を返す
 }
 ```
 
 * 0以上1未満の乱数を返せるようにしてください。ヒント: Math.Rondom()を使うと楽です。
 
 ```javascript
-rondomInRange();
+randomInRange();
 // => 0.5735230222344398
 ```
 
@@ -197,7 +197,7 @@ rondomInRange(0, 3);
 // => 2.0818157501053065
 ```
 
-* 範囲内の整数を返せるようにし、rondomInRangeが正しく振舞うようにしてください。
+* 範囲内の整数を返せるようにし、randomInRangeが正しく振舞うようにしてください。
 
 ## 7. 正解となる数を生成する
 
