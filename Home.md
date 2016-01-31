@@ -50,3 +50,14 @@
 この例の場合は 1Hit, 1Blow となります。
 
 ### 課題 - 遊んでみる
+
+http://syunta.github.io/Hit-and-Blows/
+
+## 2. 準備
+
+* このリポジトリ(git@github.com:syunta/Hit-and-Blows.git)をクローンします
+* `preparation` ブランチに移動します
+
+以降の作業はここに積み上げます。
+
+## 
