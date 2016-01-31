@@ -55,7 +55,7 @@ http://syunta.github.io/Hit-and-Blows/
 
 ## 2. 準備
 
-* このリポジトリ(git@github.com:syunta/Hit-and-Blows.git)をクローンします
+* このリポジトリ(`git@github.com:syunta/Hit-and-Blows.git`)をクローンします
 * `preparation` ブランチに移動します
 
 以降の作業はここに積み上げます。
