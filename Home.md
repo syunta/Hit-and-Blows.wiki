@@ -86,7 +86,7 @@ function printLog(message) {
 
 * 新しいメッセージが一番上に出力されるようにしてください。
 
-## 4. `Hit` を数える
+## 4. Hit を数える
 
 countHits という名前の関数が担うことにします。
 
@@ -97,7 +97,7 @@ countHits は、ユーザーの予想(experiment)と、正解(answer)を引数�
 つまり、countHitsは次のように振る舞います。
 
 ```javascript
-countHits("1234", "9274")
+countHits("1234", "9274");
 // => 2
 ```
 
@@ -114,24 +114,24 @@ function countHits(experiment, answer) {
 * 1桁だけの比較ができるようにしてください。
 
   ```javascript
-  countHits("1", "1")
+  countHits("1", "1");
   // => 1
-  countHits("2", "1")
+  countHits("2", "1");
   // => 0
   ```
 
 * 2桁の比較ができるようにしてください。
 
   ```javascript
-  countHits("12", "12")
+  countHits("12", "12");
   // => 2
-  countHits("23", "13")
+  countHits("23", "13");
   // => 1
   ```
 
 * 4桁の比較ができるようにしてください。
 
-## 5. `Blow` を数える
+## 5. Blow を数える
 
 countBlows という名前の関数が担うことにします。
 
@@ -142,7 +142,7 @@ countHitsと同様にユーザーの予想や正解のデータは、**文字列
 つまり、countBlowsは次のように振る舞います。
 
 ```javascript
-countBlows("1234", "3149")
+countBlows("1234", "3149");
 // => 3
 ```
 
@@ -158,8 +158,49 @@ function countBlows(experiment, answer) {
 * 正解に同じ数字が含まれている場合、 `Blow` として数える単純な countBlows を作ってください。この時点では、`Hit` と `Blow` の区別は行いません。
 
   ```javascript
-  countBlows("1234", "1309")
+  countBlows("1234", "1309");
   // => 2 (Hit と Blow の区別をしていない)
   ```
 
 * countBlows の内部で countHits を使い、正しく振舞う countBlows を作ってください。
+
+## 6. 乱数を作る
+
+正解となる数を生成する準備として、与えられた範囲内の整数を返す rodomInRange という名前の関数を作ります。
+
+rondomInRange は次のように振る舞います。
+
+```javascript
+rondomInRange(0, 3);
+// => 0,1,2,3 のいずれかを返す
+```
+
+### 課題 - rondomInRangeを完成させる
+
+```javascript
+function rondomInRange(min, max) {
+  return; // min~max におさまる範囲のランダムな整数を返す
+}
+```
+
+* 0以上1未満の乱数を返せるようにする。ヒント: Math.Rondom()を使うと楽です。
+
+  ```javascript
+  rondomInRange();
+  // => 0.5735230222344398
+  ```
+
+* 範囲内の乱数を返せるようにする。
+
+  ```javascript
+  rondomInRange(0, 3);
+  // => 2.0818157501053065
+  ```
+
+* 範囲内の整数を返せるようにし、rondomInRangeが正しく振舞うようにする。
+
+## 7. 正解となる数を生成する
+
+## 8. ゲームを完成させる
+
+これで必要な部品は全て完成しました。これまで作ってきた部品を使って、ゲームを完成させます。
