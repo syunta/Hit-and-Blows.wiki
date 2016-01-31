@@ -250,7 +250,7 @@ challengeはプレイヤーの入力と正解を比較します。
 function challenge() {
   // 入力と正解を比較する
   //   正解の場合、printLogで知らせ、startNewGameする
-  //   失敗の場合、countHits, countBlows で Hit/Blow を数え、printLog で知らせる。
+  //   失敗の場合、countHits/countBlows で Hit/Blow を数え、printLog で知らせる。
 }
 ```
 
