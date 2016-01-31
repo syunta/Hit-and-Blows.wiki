@@ -60,4 +60,12 @@ http://syunta.github.io/Hit-and-Blows/
 
 以降の作業はここに積み上げます。
 
-## 
+## 3. メッセージの出力
+
+最初に、プレイヤーへ `Hit` や `Blow` の数を知らせる部分から作ることにします。
+
+```javascript
+function printLog() {
+
+}
+```
