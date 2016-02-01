@@ -195,14 +195,14 @@ randomInRange();
 * 0以上、最大値以下の乱数を返せるようにしてください。
 
 ```javascript
-rondomInRange(3);
+randomInRange(3);
 // => 1.6328237531059801
 ```
 
 * 範囲内の乱数を返せるようにしてください。
 
 ```javascript
-rondomInRange(0, 3);
+randomInRange(0, 3);
 // => 2.0818157501053065
 ```
 
