@@ -185,7 +185,7 @@ function randomInRange(min, max) {
 }
 ```
 
-* 0以上1未満の乱数を返せるようにしてください。ヒント: Math.Rondom()を使うと楽です。
+* 0以上1未満の乱数を返せるようにしてください。ヒント: Math.Random()を使うと楽です。
 
 ```javascript
 randomInRange();
