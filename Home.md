@@ -230,7 +230,7 @@ function generateAnswer() {
 }
 ```
 
-* rondomInRangeを使い、好きなように作ってください。色々な方法が考えられます。
+* randomInRangeを使い、好きなように作ってください。色々な方法が考えられます。
 
 ## 8. ゲームを完成させる
 
