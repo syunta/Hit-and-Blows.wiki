@@ -177,7 +177,7 @@ randomPositiveInteger(3);
 // => 0,1,2,3 のいずれかを返す
 ```
 
-### 課題 - randomInRangeを完成させる
+### 課題 - randomPositiveIntegerを完成させる
 
 ```javascript
 function randomPositiveInteger(max) {
